@@ -1,0 +1,26 @@
+# Local datasets and downloaded artifacts
+data/
+datasets/
+*.tif
+*.tiff
+*.xlsx
+*.pth
+*.pt
+*.ckpt
+
+# Experiment outputs
+outputs/
+runs/
+checkpoints/
+*.csv.tmp
+
+# Python tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
